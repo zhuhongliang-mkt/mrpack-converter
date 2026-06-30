@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible MRPack inspection or conversion problem.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach private files, access tokens, or modpacks without redistribution permission.
+  - type: input
+    id: pack
+    attributes:
+      label: Public pack URL
+      description: Link to the original Modrinth project or version when available.
+      placeholder: https://modrinth.com/modpack/...
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome 126 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version and loader
+      placeholder: Minecraft 1.20.1 with Fabric
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain what you selected, which action you used, and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message or failure report excerpt
+      description: Remove personal information and private URLs before submitting.
+    validations:
+      required: true
+  - type: dropdown
+    id: inspection
+    attributes:
+      label: Does the standalone inspector read the file?
+      options:
+        - "Yes"
+        - "No"
+        - "Not tested"
+    validations:
+      required: true

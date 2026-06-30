@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open MRPack Converter
+    url: https://mrpackconverter.com/
+    about: Use the online converter and inspector.
+  - name: Read troubleshooting guidance
+    url: https://mrpackconverter.com/guides/fix-missing-mods
+    about: Review common causes of missing downloads and failed conversions.
