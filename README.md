@@ -9,6 +9,16 @@ Use the tools online:
 - [Inspect an MRPack file](https://mrpackconverter.com/tools/mrpack-inspector)
 - [Read the conversion guide](https://mrpackconverter.com/guides/how-to-convert-mrpack-to-zip)
 
+## Screenshots
+
+### MRPack to ZIP Converter
+
+![MRPack to ZIP Converter interface](screenshots/converter.png)
+
+### MRPack Inspector
+
+![MRPack Inspector interface](screenshots/inspector.png)
+
 ## What it does
 
 The converter reads `modrinth.index.json`, copies bundled override files, and
