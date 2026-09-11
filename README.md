@@ -6,6 +6,7 @@ modpacks distributed in Modrinth's `.mrpack` format.
 Use the tools online:
 
 - [Convert MRPack to ZIP](https://mrpackconverter.com/)
+- [Convert a CurseForge ZIP to MRPack](https://mrpackconverter.com/tools/zip-to-mrpack)
 - [Inspect an MRPack file](https://mrpackconverter.com/tools/mrpack-inspector)
 - [Read the conversion guide](https://mrpackconverter.com/guides/how-to-convert-mrpack-to-zip)
 
@@ -31,8 +32,12 @@ The standalone inspector opens an MRPack without converting it and reports:
 - Pack name and format version
 - Required Minecraft version
 - Fabric, Forge, Quilt, or NeoForge loader details
-- Referenced file and override counts
-- Client and server environment support
+- Referenced file paths, SHA-1 hashes, and override counts
+- Client and server environment flags
+
+The reverse converter accepts a CurseForge export ZIP and adds a file to the
+generated MRPack only when its CurseForge SHA-1 has an identical Modrinth match.
+Unverified files are excluded and listed in a downloadable report.
 
 ## Privacy
 
@@ -61,6 +66,7 @@ See [Troubleshooting](docs/troubleshooting.md) for practical next steps.
 ## Documentation
 
 - [How the converter works](docs/how-it-works.md)
+- [Technical verification](docs/technical-verification.md)
 - [Privacy and security](docs/privacy-and-security.md)
 - [Troubleshooting failed conversions](docs/troubleshooting.md)
 - [Contributing and reporting issues](CONTRIBUTING.md)
